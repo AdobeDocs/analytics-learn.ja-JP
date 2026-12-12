@@ -22,7 +22,7 @@ ht-degree: 63%
 
 このビデオでは、[!DNL Workspace]件のプロジェクトで[!UICONTROL 使用状況ログトラッキング &#x200B;]を使用する方法を説明します。これは、ユーザーによるAdobe Analyticsの使用状況をより深く理解するのに役立ちます。
 
->[!VIDEO](https://video.tv.adobe.com/v/22922/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509966/?captions=jpn&quality=12&learn=on)
 
 [!DNL Workspace] トラッキングオプションには、次のものがあります。
 
